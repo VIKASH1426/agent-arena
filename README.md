@@ -1,5 +1,7 @@
 # Agent Arena
 
+[![tests](https://github.com/VIKASH1426/agent-arena/actions/workflows/tests.yml/badge.svg)](https://github.com/VIKASH1426/agent-arena/actions/workflows/tests.yml)
+
 A small benchmark that gives two AI coding agents the same brief, then tests both results with the same browser checks.
 
 ## How it works

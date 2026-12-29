@@ -34,3 +34,7 @@ A real match uses your own Claude and Codex accounts: see [SETUP.md](SETUP.md) a
 - Folder separation is a convention, not a security sandbox.
 
 Built with AI coding agents. I set the requirements, made the design decisions and approved the results.
+
+## Licence
+
+[MIT](LICENSE).
